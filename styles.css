@@ -408,3 +408,6 @@ dialog{border:none;padding:0;color:var(--ink);background:var(--paper);box-shadow
 .form-status[data-state="error"] { background:#f7e6e4; color:#80392f; }
 .form-status[hidden] { display:none; }
 .form-hint a { text-decoration:underline; text-underline-offset:2px; }
+
+/* Telegram paper-plane mark, matching the existing social links. */
+.telegram-glyph { display:block; width:24px; height:24px; background:currentColor; clip-path:polygon(4% 42%,95% 7%,78% 94%,48% 71%,35% 84%,38% 59%,79% 23%,29% 56%); }
